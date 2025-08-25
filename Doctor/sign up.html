@@ -1,0 +1,121 @@
+
+<html>
+  <head>
+    <title>Sign Up</title>
+    <style>
+        * {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flexbox;
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.columnbg {
+  float: left;
+  width: 50%;
+  padding: 10px;
+  height: 100%;
+  left: 50%;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvjOoEFj-yjTHc9thf95ZfogAPnvRiMxN8MlbG6hjvuV-ZgRjN6Bi1-bzFLAvea7Xb2gw&usqp=CAU"); 
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.column {
+  float: left;
+  width: 50%;
+  padding: 10px;
+  height: 100%;
+  left: 50%; 
+  background-image: url("https://img.freepik.com/free-vector/clean-medical-background_53876-116875.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+h1 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+form {
+  border: 2px solid #ccc;
+  background-color: #fff;
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 15px;
+  border-color: darkcyan;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+button[type="submit"] {
+  background-color:rgb(33, 121, 121);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  float: right;
+}
+
+button {
+    text-align: center;
+    font-size: 16px;
+    border-radius: 6px;
+    padding: 14px 32px;
+    border: none;
+    font-weight: 600;
+    background-color:black;
+    color: white;
+    width: 100%;
+    cursor: pointer;
+}
+    </style>
+  </head>
+  <body>
+    <div class="row">
+        <div class="columnbg" style="background-color: cadetblue;">
+        <h1>Welcome to Health Care Services</h1>
+        </div>
+    <div class="column" >
+        <h1>Sign Up</h1><br><br><br><br><br><br>
+    <form action="submit-form.php" method="post">
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit">Sign Up</button>
+      <h6>Don't have an account?<a href="C:\Users\acer\Documents\html\HTML\create.html"> Create one</a></h6>
+    </form>
+    </div>
+    
+</div>
+  </body>
+</html>

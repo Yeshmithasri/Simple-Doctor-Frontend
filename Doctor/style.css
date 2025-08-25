@@ -1,0 +1,140 @@
+*{
+  box-sizing: border-box;
+}
+.navbar{
+  background-color: darkcyan;
+  color: brown;
+  padding: 20px;
+  text-align: right;
+  color: blueviolet;
+  display: block;
+  text-size-adjust: 30px;
+}
+a{
+  text-decoration: none;
+  color: navy;
+}
+.btn{
+  color: white;
+  background-color: steelblue;
+  size: 20px;
+}
+.Home{
+    position: relative;
+    text-align: center;
+    color: white;
+}
+.top-left {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+}
+.card {
+  box-shadow: 0 4px 8px 0 rgba(8, 163, 161, 0.2);
+  margin: 2px;
+  display: inline-block;
+  border-color: cadetblue;
+  
+}
+.container{
+  background-color: cadetblue;
+  color: azure;
+  align-content: center;
+  border-color: darkcyan;
+  box-shadow: 40px;
+  border-radius: 5px;
+  align-content: flex-end;
+}
+.one{
+  border-radius: 30px;
+  background-color: mediumaquamarine;
+  color: azure;
+}
+.h1{                    
+  text-align: left;
+}
+.row{
+  align-content: center;
+}
+/*about*/
+.about{
+  background-color: rgb(87, 146, 148);
+  color: aliceblue;
+  background-size: 100%;
+
+}
+.hero-text{
+  padding: 0 4em 7.5em;
+}
+.hero{
+  display: flex;
+	height: 100vh;
+	align-items: center;
+	background-image: url(https://img.onl/Rt8ErD);
+}
+/*doctor*/
+section#doctor{
+  background-color: rgb(87, 146, 148);
+  color: aliceblue;
+  background-size: 100%;
+  display: block;
+
+}
+.sh{
+  margin-top:10px;
+}
+.containers{
+  background-color: rgb(115, 186, 189);
+  color: azure;
+  align-content: center;
+  border-color: darkcyan;
+  box-shadow: 40px;
+  border-radius: 5px;
+  align-content: flex-end;
+  padding: 0 4em 7.5em;
+}
+.main-containers{
+  /*display: flex;
+  justify-content: center;*/
+  background-color: rgb(115, 186, 189);
+  color: azure;
+  /*align-items: center;*/
+  align-content: center;
+  border-color: darkcyan;
+  /*box-shadow: 40px;*/
+ /* border-radius: 5px;*/
+  /*align-content: flex-end;*/
+  /*padding: 0 4em 7.5em;*/
+}
+
+.card {
+box-shadow: 0 4px 8px 0 rgba(8, 163, 161, 0.2);
+  margin: 8px;
+  display: inline-block;
+  border-color: cadetblue;
+}
+.main-containers img{
+  width: 150px;
+  height: 150px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 50px;
+  display: block;
+  border: 10px;
+  border-color: white;
+}
+.main-card {
+  float: left;
+  width: 33.33%;
+  box-shadow: 0 4px 8px 0 rgba(8, 163, 161, 0.2);
+  /*margin: 2px;*/  
+  /*display: inline-block;*/
+  border-color: cadetblue; 
+  padding: 5px;
+  text-align: center;
+}
+.main-row:after{
+  content: "";
+  display:table;
+  clear: both;
+}
